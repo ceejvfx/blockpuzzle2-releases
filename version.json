@@ -1,11 +1,11 @@
 {
-  "versionCode": 47,
-  "versionName": "2.2.0",
-  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.2.0/BlockPuzzle2_Android.apk",
-  "sha256": "3b23b4a4726d6956f6bb6882de9915ed72723f80f99718cf3dce01834c0380f8",
+  "versionCode": 48,
+  "versionName": "2.2.1",
+  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.2.1/BlockPuzzle2_Android.apk",
+  "sha256": "b18bf962a7492a31da21106ba755d0ed0bdab87744ea6514c1d142d3228ce7fa",
   "size": 1173576,
   "notes": [
-    "True fullscreen now: the status bar with battery and time is hidden while you play, so the game fills the whole screen. Swipe from the edge if you need the bars; they show for a moment, then hide again on their own.",
-    "Loading screen now matches the game title exactly and fills the whole screen: same Gasoek font, porcelain title on deep green with the red slash, centred blocks fully visible bouncing, no clipped blocks or low empty card."
+    "Loading screen layout fixed: the bouncing blocks and chainsaw no longer overlap the Torture title.",
+    "The red slash now cuts across Puzzle like the game title, and spacing is measured from the real title size so nothing overlaps on any phone."
   ]
 }
