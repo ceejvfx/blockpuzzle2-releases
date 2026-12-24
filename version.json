@@ -1,13 +1,13 @@
 {
-  "versionCode": 55,
-  "versionName": "2.3.2",
-  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.3.2/BlockPuzzle2_Android.apk",
-  "sha256": "55093c1c4ec3a060125207855166101414ea293f64ea778e29f2708be6656a8e",
-  "size": 1214536,
+  "versionCode": 59,
+  "versionName": "2.3.6",
+  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.3.6/BlockPuzzle2_Android.apk",
+  "sha256": "6c7b7dbcd0b6fb8bcc122451bf5619c0a9d8ac319ddde66f0f47fb3c68ee3615",
+  "size": 1222728,
   "notes": [
-    "EXTREME brutal: all 17 new tools open a deep wound along the seam with torn flesh lips, dark cavity, fat, torn flaps and gut strands inside the block body.",
-    "Blood spray and arterial spurts pulse out, blood runs and drips, splatter covers the block. The block shakes and screams in stages, and the cut is slower so every inch is felt.",
-    "The wound and mark are attached to the block and move with it. After the cut separates, all effects clean up: no leftover mark on screen.",
-    "Friendly mode stays lovely: pastel, sparkles, no blood, no shaking, no screams. Heart after cut, transparent icons, quotes and sounds kept."
+    "Blender blood pour: when the tower is formed and the blender has blood, tap the blender to pour it over the tower, or tap Not now. The blender empties to completely empty as it pours.",
+    "The tower face is the latest placed block layer's face lying on top of the tower, scared, crying and choking on the blood. No faces on the side.",
+    "Thick, viscous, deep-red blended blood: heavy stream, splash droplets, glossy pool spreading over the top, streaks dripping down the sides, puddle at the base.",
+    "The real 3D blender from the game tilts over the tower and disappears after pouring. The soaked tower moves aside, a new container appears, and in the bin the pour happens before the oven. Friendly mode stays lovely."
   ]
 }
