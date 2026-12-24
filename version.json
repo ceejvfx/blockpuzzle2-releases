@@ -1,11 +1,11 @@
 {
-  "versionCode": 45,
-  "versionName": "2.1.8",
-  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.1.8/BlockPuzzle2_Android.apk",
-  "sha256": "e1128173c450557fe2c16bc320916de9be3bc820f80a4fc2c38eeb5d7f2b2002",
-  "size": 1095612,
+  "versionCode": 46,
+  "versionName": "2.1.9",
+  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.1.9/BlockPuzzle2_Android.apk",
+  "sha256": "ff023d7bfda84c48865a0effe47ebcd8e8366935dfee7585f1ff3bb82de66588",
+  "size": 1103804,
   "notes": [
-    "Buttons and dialogs match the game sign style exactly: cream glossy card, deep green border, glossy red/cream pills, animated, no classic dialogs.",
-    "Auto mode in Settings, on by default: every tap-fast part taps itself."
+    "Loading screen is in: a Block Puzzle Torture loading card covers the dark boot gap, with bouncing blocks, a glitching title, a running chainsaw that visibly shakes, and animated progress.",
+    "No more blank dark screen for seconds on open, and Settings/dialogs no longer lag or scroll rough."
   ]
 }
