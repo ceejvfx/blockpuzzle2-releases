@@ -1,12 +1,13 @@
 {
-  "versionCode": 52,
-  "versionName": "2.2.5",
-  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.2.5/BlockPuzzle2_Android.apk",
-  "sha256": "b2fbd973921d63aab1afe11f5b3072fced39d026000628cc8642a52db334b32c",
-  "size": 1198152,
+  "versionCode": 53,
+  "versionName": "2.3.0",
+  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.3.0/BlockPuzzle2_Android.apk",
+  "sha256": "5a36fac9ddb0078f8912ec13c7b35346574e855a0fe2a218860951bc465a43bb",
+  "size": 1206344,
   "notes": [
-    "Acid mark fixed: the melted trail sits exactly on the dashed seam, a narrow wet melted line, no black char blob or black spots. The bottle stays close with a short stream landing right on the cut line.",
-    "Pull fixed: gut strands live inside the torn opening between the actual torn pieces, growing as they separate, scaled to the block. No huge screaming faces at the sides; the face stays on the block.",
-    "Friendly mode stays lovely with Bubble Drip and gentle candy pull."
+    "17 new brutal tools in the library (34 total): Rack, Blowtorch, Barbed Wire, Razor Wire, Circular Saw, Hot Iron, Band Saw, Angle Grinder, Water Jet, Plasma Cutter, Scalpel, Machete, Garrote Wire, Glass Shard, Tin Snips, Bolt Cutter, Reciprocating Saw. Each splits only along the dashed seam, more brutal than the existing tools, with its own sound and begging quotes.",
+    "The Rack ties both sides of the seam with ropes to winches and pulls them apart, gut strands stretching inside the opening until the body splits on the seam.",
+    "Heart after the cut now applied to every custom tool, including Acid Drip: it appears and depletes like the original tools.",
+    "Friendly mode stays lovely with pastel gentle variants of every new tool. All tool icons transparent background."
   ]
 }
