@@ -1,12 +1,12 @@
 {
-  "versionCode": 51,
-  "versionName": "2.2.4",
-  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.2.4/BlockPuzzle2_Android.apk",
-  "sha256": "2ef37cbe8c80f44c17152e564cf5aaf6039961027585513bd192a297dc2a2db7",
+  "versionCode": 52,
+  "versionName": "2.2.5",
+  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.2.5/BlockPuzzle2_Android.apk",
+  "sha256": "b2fbd973921d63aab1afe11f5b3072fced39d026000628cc8642a52db334b32c",
   "size": 1198152,
   "notes": [
-    "Pull resistance: the block does not want to tear, clings and begs, then forced pain escalates with shaking, tears, screams and quotes until the snap.",
-    "Acid Drip fixed: bottle slides slowly along the dashed cut line, pouring only on the part being cut. No floating bottle, no tray mismatch, quote only after picking a block.",
+    "Acid mark fixed: the melted trail sits exactly on the dashed seam, a narrow wet melted line, no black char blob or black spots. The bottle stays close with a short stream landing right on the cut line.",
+    "Pull fixed: gut strands live inside the torn opening between the actual torn pieces, growing as they separate, scaled to the block. No huge screaming faces at the sides; the face stays on the block.",
     "Friendly mode stays lovely with Bubble Drip and gentle candy pull."
   ]
 }
