@@ -1,11 +1,11 @@
 {
-  "versionCode": 46,
-  "versionName": "2.1.9",
-  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.1.9/BlockPuzzle2_Android.apk",
-  "sha256": "ff023d7bfda84c48865a0effe47ebcd8e8366935dfee7585f1ff3bb82de66588",
-  "size": 1103804,
+  "versionCode": 47,
+  "versionName": "2.2.0",
+  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.2.0/BlockPuzzle2_Android.apk",
+  "sha256": "3b23b4a4726d6956f6bb6882de9915ed72723f80f99718cf3dce01834c0380f8",
+  "size": 1173576,
   "notes": [
-    "Loading screen is in: a Block Puzzle Torture loading card covers the dark boot gap, with bouncing blocks, a glitching title, a running chainsaw that visibly shakes, and animated progress.",
-    "No more blank dark screen for seconds on open, and Settings/dialogs no longer lag or scroll rough."
+    "True fullscreen now: the status bar with battery and time is hidden while you play, so the game fills the whole screen. Swipe from the edge if you need the bars; they show for a moment, then hide again on their own.",
+    "Loading screen now matches the game title exactly and fills the whole screen: same Gasoek font, porcelain title on deep green with the red slash, centred blocks fully visible bouncing, no clipped blocks or low empty card."
   ]
 }
