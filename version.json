@@ -1,11 +1,11 @@
 {
-  "versionCode": 43,
-  "versionName": "2.1.6",
-  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.1.6/BlockPuzzle2_Android.apk",
-  "sha256": "6faad91b7e266fa22a8392722ae2ac546e4934695acf40feefaeb28305016e51",
+  "versionCode": 44,
+  "versionName": "2.1.7",
+  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.1.7/BlockPuzzle2_Android.apk",
+  "sha256": "c4d5179dc4a81fc71095ead12e6ed73299a7ac81258f19ce199c3ea18e1b4716",
   "size": 1095612,
   "notes": [
-    "Blender no longer blocks the screen: the oven and bake camera in the bin pull back and angle around the blender, whole scene in frame.",
-    "Update dialog is a modern animated card in the game colours, no classic dialog."
+    "Auto mode in Settings, on by default: every tap-fast part (tear, pull, cheese) taps itself, no repeated tapping.",
+    "Turn Auto mode off in Settings to tap fast yourself; choice remembered."
   ]
 }
