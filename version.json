@@ -1,12 +1,13 @@
 {
-  "versionCode": 54,
-  "versionName": "2.3.1",
-  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.3.1/BlockPuzzle2_Android.apk",
-  "sha256": "c6eecf970513b0d49cdd27b360208dd4672c841391fa5c59fbda00c293086690",
-  "size": 1210440,
+  "versionCode": 55,
+  "versionName": "2.3.2",
+  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.3.2/BlockPuzzle2_Android.apk",
+  "sha256": "55093c1c4ec3a060125207855166101414ea293f64ea778e29f2708be6656a8e",
+  "size": 1214536,
   "notes": [
-    "All 17 new tools redone realistic, not cartoonish: brushed steel, rust, wood-grain handles, blood smears and shadows matching the existing 3D tools. Bigger tools, cutting edge sits on the seam, no more tiny floating scalpel.",
-    "Cut motion depends on the tool: Rack winch-pull, Blowtorch hover-melt, Barbed Wire saws back-forth, Circular Saw spins and chews, Machete chop slams, Bolt Cutter crushes then snaps, and more, each clean and different.",
-    "Heart after the cut, transparent icons, begging quotes, per-tool sounds, Friendly pastel variants kept."
+    "EXTREME brutal: all 17 new tools open a deep wound along the seam with torn flesh lips, dark cavity, fat, torn flaps and gut strands inside the block body.",
+    "Blood spray and arterial spurts pulse out, blood runs and drips, splatter covers the block. The block shakes and screams in stages, and the cut is slower so every inch is felt.",
+    "The wound and mark are attached to the block and move with it. After the cut separates, all effects clean up: no leftover mark on screen.",
+    "Friendly mode stays lovely: pastel, sparkles, no blood, no shaking, no screams. Heart after cut, transparent icons, quotes and sounds kept."
   ]
 }
