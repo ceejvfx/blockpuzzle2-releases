@@ -1,11 +1,11 @@
 {
-  "versionCode": 44,
-  "versionName": "2.1.7",
-  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.1.7/BlockPuzzle2_Android.apk",
-  "sha256": "c4d5179dc4a81fc71095ead12e6ed73299a7ac81258f19ce199c3ea18e1b4716",
+  "versionCode": 45,
+  "versionName": "2.1.8",
+  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.1.8/BlockPuzzle2_Android.apk",
+  "sha256": "e1128173c450557fe2c16bc320916de9be3bc820f80a4fc2c38eeb5d7f2b2002",
   "size": 1095612,
   "notes": [
-    "Auto mode in Settings, on by default: every tap-fast part (tear, pull, cheese) taps itself, no repeated tapping.",
-    "Turn Auto mode off in Settings to tap fast yourself; choice remembered."
+    "Buttons and dialogs match the game sign style exactly: cream glossy card, deep green border, glossy red/cream pills, animated, no classic dialogs.",
+    "Auto mode in Settings, on by default: every tap-fast part taps itself."
   ]
 }
