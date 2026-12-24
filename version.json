@@ -1,12 +1,13 @@
 {
-  "versionCode": 60,
-  "versionName": "2.3.7",
-  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.3.7/BlockPuzzle2_Android.apk",
-  "sha256": "c71b26fd771fab00bb5544266770e04d295a58e98da06e1445b907470f2578c6",
-  "size": 1222728,
+  "versionCode": 61,
+  "versionName": "2.3.8",
+  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.3.8/BlockPuzzle2_Android.apk",
+  "sha256": "4b5f57cd41451196f43771224b16247b578925e814488d44654a3fa9235894a7",
+  "size": 1226824,
   "notes": [
-    "Tower pour face removed: no added face on the tower. The blocks already have their own faces; the latest layer itself shakes and squashes scared while the blood pours.",
-    "Wound marks match the tool: only Blowtorch, Hot Iron and Plasma char and melt black. Scalpel, Razor Wire and Garrote leave a clean fresh incision, Barbed Wire a torn punctured tear, saws and discs a chewed shredded kerf, Machete, Glass, Snips and Bolt Cutter a chop or crush split, Water Jet a clean washed cut, Rack a stretched tear with gut inside. Fresh wounds are wet red, never burnt.",
-    "Lag fixed: effects are lighter and adapt to your phone, so cutting stays smooth on low-end phones."
+    "Pour blood graphics redone at game quality: no more pixelated overlay drips or flat texture planes. The blood is real 3D liquid now, same colour and wet gloss as the game blood decals.",
+    "Blood spreads over the top of the tower first, pooling deep red, then overflows: coating and glossy drips with hanging beads run down the sides, drops fall to a puddle stamped with the game decal system itself.",
+    "The stream is a thick tapered liquid tube curving from the blender lip, pulsing as it pours and thinning as the blender empties, with a splash crater where it lands. Blender stays in frame while pouring.",
+    "Still smooth: drips, beads and splash are instanced geometry with shared materials, no textures and no 2D overlay particles during the pour."
   ]
 }
