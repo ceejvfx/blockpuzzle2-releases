@@ -1,11 +1,12 @@
 {
-  "versionCode": 48,
-  "versionName": "2.2.1",
-  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.2.1/BlockPuzzle2_Android.apk",
-  "sha256": "b18bf962a7492a31da21106ba755d0ed0bdab87744ea6514c1d142d3228ce7fa",
-  "size": 1173576,
+  "versionCode": 50,
+  "versionName": "2.2.3",
+  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.2.3/BlockPuzzle2_Android.apk",
+  "sha256": "c9d7af3ad698ff0e85bba9060c57803a48e9cf2e348592aac37df00a66e00c74",
+  "size": 1189960,
   "notes": [
-    "Loading screen layout fixed: the bouncing blocks and chainsaw no longer overlap the Torture title.",
-    "The red slash now cuts across Puzzle like the game title, and spacing is measured from the real title size so nothing overlaps on any phone."
+    "New Acid Drip tool: a realistic bottle pours acid that melts the block with a charred, bubbling, smoking pool and sumisirit sizzle.",
+    "Brutal gut cheese-pull: wet flesh strands stretch, thin, tremble and snap one by one.",
+    "Realistic sound effects for all 17 tools. Friendly mode stays lovely with Bubble Drip and candy strands."
   ]
 }
