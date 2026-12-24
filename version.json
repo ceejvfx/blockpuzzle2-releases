@@ -1,13 +1,12 @@
 {
-  "versionCode": 59,
-  "versionName": "2.3.6",
-  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.3.6/BlockPuzzle2_Android.apk",
-  "sha256": "6c7b7dbcd0b6fb8bcc122451bf5619c0a9d8ac319ddde66f0f47fb3c68ee3615",
+  "versionCode": 60,
+  "versionName": "2.3.7",
+  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.3.7/BlockPuzzle2_Android.apk",
+  "sha256": "c71b26fd771fab00bb5544266770e04d295a58e98da06e1445b907470f2578c6",
   "size": 1222728,
   "notes": [
-    "Blender blood pour: when the tower is formed and the blender has blood, tap the blender to pour it over the tower, or tap Not now. The blender empties to completely empty as it pours.",
-    "The tower face is the latest placed block layer's face lying on top of the tower, scared, crying and choking on the blood. No faces on the side.",
-    "Thick, viscous, deep-red blended blood: heavy stream, splash droplets, glossy pool spreading over the top, streaks dripping down the sides, puddle at the base.",
-    "The real 3D blender from the game tilts over the tower and disappears after pouring. The soaked tower moves aside, a new container appears, and in the bin the pour happens before the oven. Friendly mode stays lovely."
+    "Tower pour face removed: no added face on the tower. The blocks already have their own faces; the latest layer itself shakes and squashes scared while the blood pours.",
+    "Wound marks match the tool: only Blowtorch, Hot Iron and Plasma char and melt black. Scalpel, Razor Wire and Garrote leave a clean fresh incision, Barbed Wire a torn punctured tear, saws and discs a chewed shredded kerf, Machete, Glass, Snips and Bolt Cutter a chop or crush split, Water Jet a clean washed cut, Rack a stretched tear with gut inside. Fresh wounds are wet red, never burnt.",
+    "Lag fixed: effects are lighter and adapt to your phone, so cutting stays smooth on low-end phones."
   ]
 }
