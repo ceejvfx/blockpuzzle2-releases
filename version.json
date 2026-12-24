@@ -1,0 +1,12 @@
+{
+  "versionCode": 42,
+  "versionName": "2.1.5",
+  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.1.5/BlockPuzzle2_Android.apk",
+  "sha256": "1ed7351b260482e94c734480986881ec0bd413c82bb8fda7cbcab85d6a9a4c4b",
+  "size": 1095612,
+  "notes": [
+    "Quote timing fixed: the pick quote shows once when you choose a block, and the after-cut quote shows only after the pieces fully separate.",
+    "No more double or flashing quotes; each line stays readable.",
+    "Trash and friendly rainbow-portal quotes keep their correct timing."
+  ]
+}
