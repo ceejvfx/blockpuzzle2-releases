@@ -1,13 +1,12 @@
 {
-  "versionCode": 53,
-  "versionName": "2.3.0",
-  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.3.0/BlockPuzzle2_Android.apk",
-  "sha256": "5a36fac9ddb0078f8912ec13c7b35346574e855a0fe2a218860951bc465a43bb",
-  "size": 1206344,
+  "versionCode": 54,
+  "versionName": "2.3.1",
+  "apkUrl": "https://github.com/ceejvfx/blockpuzzle2-releases/releases/download/v2.3.1/BlockPuzzle2_Android.apk",
+  "sha256": "c6eecf970513b0d49cdd27b360208dd4672c841391fa5c59fbda00c293086690",
+  "size": 1210440,
   "notes": [
-    "17 new brutal tools in the library (34 total): Rack, Blowtorch, Barbed Wire, Razor Wire, Circular Saw, Hot Iron, Band Saw, Angle Grinder, Water Jet, Plasma Cutter, Scalpel, Machete, Garrote Wire, Glass Shard, Tin Snips, Bolt Cutter, Reciprocating Saw. Each splits only along the dashed seam, more brutal than the existing tools, with its own sound and begging quotes.",
-    "The Rack ties both sides of the seam with ropes to winches and pulls them apart, gut strands stretching inside the opening until the body splits on the seam.",
-    "Heart after the cut now applied to every custom tool, including Acid Drip: it appears and depletes like the original tools.",
-    "Friendly mode stays lovely with pastel gentle variants of every new tool. All tool icons transparent background."
+    "All 17 new tools redone realistic, not cartoonish: brushed steel, rust, wood-grain handles, blood smears and shadows matching the existing 3D tools. Bigger tools, cutting edge sits on the seam, no more tiny floating scalpel.",
+    "Cut motion depends on the tool: Rack winch-pull, Blowtorch hover-melt, Barbed Wire saws back-forth, Circular Saw spins and chews, Machete chop slams, Bolt Cutter crushes then snaps, and more, each clean and different.",
+    "Heart after the cut, transparent icons, begging quotes, per-tool sounds, Friendly pastel variants kept."
   ]
 }
